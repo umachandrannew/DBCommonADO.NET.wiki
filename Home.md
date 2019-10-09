@@ -23,7 +23,11 @@ Invoke the method **DBOperation_Read** passing the "select statement" as string
 
 **d.DBOperation_Update("select * from  tablename--blah blah..");**
 The method updates the  state of DataReader **dr**
+
 Iterate through the **d.dr** to get the result set
+
+**while(d.dr.Read())**
+**{.....}**
 
 ### //Update
 Invoke the same old method **DBOperation_Update** passing the "update statement" as string
