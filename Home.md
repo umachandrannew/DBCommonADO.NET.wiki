@@ -1,7 +1,7 @@
 # Welcome to the DBCommonADO.NET wiki!
 
 This is Reusable Code of Database agnostic lightweight ADO.NET, leveraging the power of **System.Data.Common**.
-unlike Entity Framework, this code is the simplest way for performing CRUD operations and Call Stored Procedures.
+unlike Entity Framework, this code is the simplest way for performing **CRUD operations** and Call **Stored Procedures**.
 
 This code can be used in any applications like  **ASP.NET MVC,  ASP.NET Web forms, Webapi, Windows forms, WPF**
 
@@ -41,11 +41,11 @@ Invoke the same old method **DBOperation_Update** passing the "delete statement"
 
 **d.DBOperation_Update("delete from tablename--blah blah..");**
 
-### Calling Stored Procedures
-Create  **List<DataParam> sqlParams = new List<DataParam>()** - to add all Stored Procedure parameters (input and output)
+## Calling Stored Procedures
+Create  **`List<DataParam> sqlParams = new List<DataParam>()`** - to add all Stored Procedure parameters (input and output)
 Invoke the method **DBOperation_ExecuteProcedure** passing the  parameters "Stored Procedure name" as string and
-"Stored procedure parameters" as List<DataParam>.
-The method returns " List<DataParam>". 
+"Stored procedure parameters" as `List<DataParam>`.
+The method returns "`List<DataParam>`". 
 Iterate through the list to get the result of the output 
 
               
