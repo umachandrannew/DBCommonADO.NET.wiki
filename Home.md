@@ -1,4 +1,4 @@
-# Welcome to the DBCommonADO.NET wiki!
+# Reusable Lightweight ADO.NET Code
 
 This is Reusable Code of Database agnostic lightweight ADO.NET, leveraging the power of **System.Data.Common**.
 Unlike Entity Framework, this code is the simplest way for performing **CRUD operations** and Call **Stored Procedures**.
